@@ -1,0 +1,20 @@
+{
+  "name": "spaced-recall-academy",
+  "version": "1.0.0",
+  "description": "Build an education platform for spaced-repetition flashcards and mastery progress analytics — Created by RepoForge AI",
+  "type": "module",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node --test tests/app.test.js"
+  },
+  "keywords": [
+    "node.js",
+    "rest api",
+    "html5/esm",
+    "json db",
+    "repoforge-ai"
+  ],
+  "author": "RepoForge AI",
+  "license": "MIT"
+}

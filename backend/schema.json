@@ -1,0 +1,62 @@
+{
+  "application": "spaced-recall-academy",
+  "generatedBy": "RepoForge AI",
+  "version": "1.0.0",
+  "table": "modules",
+  "columns": [
+    {
+      "name": "id",
+      "type": "uuid",
+      "primaryKey": true
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "required": true
+    },
+    {
+      "name": "metric",
+      "type": "number",
+      "default": 0
+    },
+    {
+      "name": "category",
+      "type": "enum",
+      "values": [
+        "Systems",
+        "Algorithms",
+        "AI/ML",
+        "Security",
+        "Frontend"
+      ]
+    },
+    {
+      "name": "status",
+      "type": "enum",
+      "values": [
+        "New",
+        "Learning",
+        "Review",
+        "Mastered"
+      ]
+    },
+    {
+      "name": "tags",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "notes",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "createdAt",
+      "type": "iso8601"
+    },
+    {
+      "name": "updatedAt",
+      "type": "iso8601"
+    }
+  ]
+}
